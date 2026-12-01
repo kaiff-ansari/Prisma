@@ -1,0 +1,4 @@
+/node_modules
+.env*
+ 
+prismaImpl/src/generated/prisma 
